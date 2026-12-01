@@ -1,0 +1,6 @@
+name: MineFastCommon
+version: 1.0.0
+main: minefast.common.MineFastCommon
+api-version: '26.3'
+author: MineFastDev
+description: Общий модуль с простым API для работы с SQLite

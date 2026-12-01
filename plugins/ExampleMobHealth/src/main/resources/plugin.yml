@@ -1,0 +1,16 @@
+name: ExampleMobHealth
+version: '${version}'
+main: minefast.example.mobhealth.ExampleMobHealthPlugin
+api-version: '26.3'
+authors: [MineFast]
+description: Пример плагина с конфигурацией — меняет здоровье мобов.
+commands:
+  mobhealth:
+    description: Перезагружает конфиг здоровья мобов.
+    usage: /mobhealth reload
+    permission: minefast.mobhealth
+
+permissions:
+  minefast.mobhealth:
+    description: Доступ к перезагрузке конфига здоровья мобов.
+    default: op

@@ -1,0 +1,23 @@
+name: ExampleDatabase
+version: '${version}'
+main: minefast.example.database.ExampleDatabasePlugin
+api-version: '26.3'
+authors: [MineFast]
+description: Пример плагина с SQLite — монеты игроков, команды и управление балансом.
+depend: [MineFastCommon]
+commands:
+  balance:
+    description: Показывает твой баланс или баланс другого игрока.
+    usage: /balance [игрок]
+  coins:
+    description: Управляет монетами игроков.
+    usage: /coins give|take|set <игрок> <число>
+    permission: minefast.coins.admin
+
+permissions:
+  minefast.coins.admin:
+    description: Право выдавать, забирать и ставить монеты.
+    default: op
+  minefast.balance.others:
+    description: Право смотреть баланс других игроков.
+    default: op

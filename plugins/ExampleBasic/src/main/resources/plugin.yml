@@ -1,0 +1,6 @@
+name: ExampleBasic
+version: '${version}'
+main: minefast.example.basic.ExampleBasicPlugin
+api-version: '26.3'
+authors: [MineFast]
+description: Пустой базовый плагин — с него начинается любой проект.

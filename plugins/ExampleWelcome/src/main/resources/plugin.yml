@@ -1,0 +1,6 @@
+name: ExampleWelcome
+version: '${version}'
+main: minefast.example.welcome.ExampleWelcomePlugin
+api-version: '26.3'
+authors: [MineFast]
+description: Приветствие в чате через 5 секунд после входа с MiniMessage и hex-цветами.

@@ -1,0 +1,9 @@
+# Скопируй этот файл в local.properties и поменяй под себя.
+# local.properties в git не попадает.
+
+# Путь к лаунчеру Minecraft (нужен только для ./gradlew runClient).
+# Windows: MINECRAFT_LAUNCHER=C:\\Program Files\\Minecraft Launcher\\MinecraftLauncher.exe
+# Linux:   MINECRAFT_LAUNCHER=/usr/bin/minecraft-launcher
+
+# Сколько памяти дать тестовому серверу.
+# (по умолчанию 2G — меняется в test-server/build.gradle.kts)
